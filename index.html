@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexa VPN | Fast, private, unrestricted internet</title>
+  <meta name="description" content="Nexa VPN: stable connections, real speed, and true privacy on every device. No logs, global servers, 24/7 support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="stage">
+    <canvas id="globe"></canvas>
+    <div class="nebula"></div>
+    <div class="vignette"></div>
+
+    <header class="topbar">
+      <a class="logo" href="#">
+        <span class="logo-mark">N</span>
+        <span>Nexa <small>VPN</small></span>
+      </a>
+      <ul class="nav-pills">
+        <li>94 countries</li>
+        <li>3,200+ servers</li>
+        <li>10 devices</li>
+        <li>99.9% uptime</li>
+      </ul>
+      <div class="apps">
+        <a href="#">Windows</a>
+        <a href="#">Android</a>
+        <a href="#">iOS</a>
+        <a href="#">Mac</a>
+      </div>
+    </header>
+
+    <aside class="hud left">
+      <section class="glass">
+        <p class="kicker">About us</p>
+        <h1>Open internet, backed by a global network</h1>
+        <p>Nexa is a product and network team focused on real speed, privacy, and a stable connection on every device.</p>
+        <div class="chips">
+          <span>No logs</span>
+          <span>24/7 support</span>
+          <span>Updated protocols</span>
+        </div>
+      </section>
+      <section class="glass feats">
+        <p class="kicker">Features</p>
+        <ul>
+          <li><b>Real speed</b><span>WireGuard with 10 Gbps links</span></li>
+          <li><b>No logs</b><span>Browsing history and DNS are not stored</span></li>
+          <li><b>Kill Switch</b><span>Traffic stays protected if the tunnel drops</span></li>
+          <li><b>Ad blocker</b><span>Ads and trackers blocked by default</span></li>
+          <li><b>Split Tunnel</b><span>Choose which apps use the VPN</span></li>
+        </ul>
+      </section>
+    </aside>
+
+    <aside class="hud right">
+      <section class="glass">
+        <p class="status"><i></i> Network online</p>
+        <div class="metrics">
+          <div><strong>184</strong><small>Mbps down</small></div>
+          <div><strong>41</strong><small>Mbps up</small></div>
+          <div><strong>28</strong><small>ms ping</small></div>
+        </div>
+        <div class="bar"><b></b></div>
+        <p class="meta">WireGuard · AES-256 · Frankfurt</p>
+        <p class="kicker">Servers</p>
+        <ul class="cities">
+          <li>Moscow</li>
+          <li>Berlin</li>
+          <li>Stockholm</li>
+          <li>Amsterdam</li>
+          <li class="on">Frankfurt</li>
+          <li>Paris</li>
+          <li>London</li>
+          <li>Istanbul</li>
+          <li>Dubai</li>
+          <li>New York</li>
+          <li>Tokyo</li>
+          <li>Singapore</li>
+        </ul>
+      </section>
+      <section class="glass contact">
+        <p class="kicker">Contact us</p>
+        <p class="meta">Reach us on social or email</p>
+        <div class="socials">
+          <a class="social ig" href="https://instagram.com/nexavpn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="24" x2="24" y2="0"><stop stop-color="#f58529"/><stop offset=".5" stop-color="#dd2a7b"/><stop offset="1" stop-color="#8134af"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#ig)" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="url(#ig)" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.1" fill="#dd2a7b"/></svg>
+            Instagram
+          </a>
+          <a class="social tg" href="https://t.me/nexavpn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#229ED9"/><path fill="#fff" d="M16.9 8.2c.2-.1.4.1.3.3l-1.8 8.5c-.1.5-.5.6-.8.4l-2.5-1.8-1.2 1.2c-.2.2-.4.1-.4-.1l.2-2.7 5-4.5c.2-.2 0-.3-.2-.1l-6.2 3.9-2.4-.8c-.5-.2-.5-.5.1-.7l9.9-3.6z"/></svg>
+            Telegram
+          </a>
+          <a class="social mail" href="mailto:hello@nexa.vpn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2" fill="#6366f1"/><path d="M4 7.2 12 12.4 20 7.2" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Email
+          </a>
+        </div>
+      </section>
+    </aside>
+
+    <footer class="dock">
+      <article><b>AES-256</b><span>Military-grade encryption</span></article>
+      <article><b>Secure DNS</b><span>Inside the VPN tunnel</span></article>
+      <article><b>Obfuscation</b><span>For restricted networks</span></article>
+      <article><b>24/7</b><span>Live support</span></article>
+    </footer>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./assets/vendor/three/three.module.js"
+    }
+  }
+  </script>
+  <script src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/globe.js"></script>
+</body>
+</html>
